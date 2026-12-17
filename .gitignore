@@ -5,3 +5,6 @@ next-env.d.ts
 .env*.local
 mail_log.txt
 .env
+.vercel
+
+public/img/products/extras/*.MP4

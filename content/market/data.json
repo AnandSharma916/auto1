@@ -218,13 +218,11 @@
             "name": "Two Wheeler Friction Clutch Plate",
             "label": "Friction Clutch Plates",
             "banner": "banner_2w_clutch_plate.avif?v=20261005_bigbanner",
-            "hero": "2w_clutch_pack.avif?v=20261005_nocut",
-            "spec_img": "2w_clutch_pack.avif?v=20261005_nocut",
+            "hero": "C0145T01.JPG",
+            "spec_img": "C0145T01.JPG",
             "cards": [
-                "2w_clutch_pack.avif?v=20261005_nocut",
-                "2w_assembly_1.avif?v=20261005_nocut",
-                "2w_hub_center.avif?v=20261005_nocut",
-                "2w_clutch_assembly.avif?v=20261005_nocut"
+                "C0145T01.JPG",
+                "C0146T01.JPG"
             ],
             "specs": [
                 [
@@ -273,13 +271,13 @@
             "name": "Two Wheeler Clutch Pressure Plate",
             "label": "Clutch Pressure Plates",
             "banner": "banner_2w_pressure_plate.avif?v=20261005_bigbanner",
-            "hero": "2w_clutch_assembly_alt.avif?v=20261005_bigspecimg",
-            "spec_img": "2w_clutch_assembly_alt.avif?v=20261005_bigspecimg",
+            "hero": "C0147T01.JPG",
+            "spec_img": "C0147T01.JPG",
             "cards": [
-                "2w_clutch_assembly_alt.avif?v=20261005_bigspecimg",
-                "2w_hub_center.avif?v=20261005_nocut",
-                "2w_clutch_pack.avif?v=20261005_nocut",
-                "2w_clutch_assembly.avif?v=20261005_nocut"
+                "C0147T01.JPG",
+                "C0148T01.JPG",
+                "C0149T01.JPG",
+                "C0150T01.JPG"
             ],
             "specs": [
                 [
