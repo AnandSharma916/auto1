@@ -1976,13 +1976,13 @@
  background-color: #cbd5e1;
  transition: all 0.3s ease;
  margin-bottom: 8px;
-}.timeline-node.active.timeline-dot {
+}.timeline-node.active .timeline-dot {
  width: 10px;
  height: 10px;
  background-color: var(--brand-red, #8f0000);
  box-shadow: 0 0 0 4px rgba(143, 0, 0, 0.16);
  transform: scale(1.1);
-}.timeline-node.completed.timeline-dot {
+}.timeline-node.completed .timeline-dot {
  background-color: var(--brand-red, #8f0000);
 }.timeline-label {
  font-size: 0.74rem;
@@ -1990,10 +1990,10 @@
  color: #64748b;
  transition: all 0.3s ease;
  white-space: nowrap;
-}.timeline-node.active.timeline-label {
+}.timeline-node.active .timeline-label {
  color: var(--brand-red, #8f0000);
  font-weight: 700;
-}.timeline-node:hover.timeline-label {
+}.timeline-node:hover .timeline-label {
  color: var(--brand-red, #8f0000);
 }
 
@@ -3014,7 +3014,7 @@
  });
 
  // 3. Update Stepper Timeline Track & Nodes
- const nodes = document.querySelectorAll('.logistics-timeline-track.timeline-node');
+ const nodes = document.querySelectorAll('.logistics-timeline-track .timeline-node');
  nodes.forEach((node, idx) => {
  node.classList.toggle('active', idx === activeCityId);
  node.classList.toggle('completed', idx <= activeCityId);
@@ -3137,7 +3137,7 @@
  });
 
  // Bind timeline nodes
- const nodes = document.querySelectorAll('.logistics-timeline-track.timeline-node');
+ const nodes = document.querySelectorAll('.logistics-timeline-track .timeline-node');
  nodes.forEach((node, idx) => {
  node.onclick = function(e) {
  if (e) { e.preventDefault(); e.stopPropagation(); }
